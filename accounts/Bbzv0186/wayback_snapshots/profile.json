@@ -1,12 +1,20 @@
 {
   "name": "柠夏 🍥🏳️‍⚧️",
   "username": "@Bbzv0186",
-  "bio": "生如夏花之绚烂，死如秋叶之静美",
-  "location": "",
+  "bio": "生如夏花之绚烂，死如秋叶之静美\n恋人：@shshu15528",
+  "location": "新加坡",
   "link": "https://bbzv.de5.net/",
   "avatar": "avatar/avatar.jpg",
   "banner": "avatar/1500x500.jpg",
   "pinned": "",
-  "_avatar_source": "https://pbs.twimg.com/profile_images/2059886531322515459/HqUlYxp__normal.jpg",
-  "bio_entities": {}
+  "_avatar_source": "https://pbs.twimg.com/profile_images/2119763005525413888/HrCzxDnT_normal.jpg",
+  "bio_entities": {
+    "mentions": [
+      {
+        "end": 30,
+        "start": 19,
+        "username": "shshu15528"
+      }
+    ]
+  }
 }
